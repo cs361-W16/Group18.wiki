@@ -9,3 +9,4 @@
  * Check top card function
  * Check if any same suited cards can be removed
  * Check if no cards can be removed go to first bullet point
+ * if deck is empty, check for win condition, otherwise lose
