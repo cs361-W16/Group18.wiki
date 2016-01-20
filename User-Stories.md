@@ -1,7 +1,17 @@
+
+Card: As a user I want a complete deck of cards
+Conversation: The game is dependant on 52 card deck and is needed. 
+Confirmation: Tests if all and only one copy of the 52 cards are present in the deck.
+
 * Create deck of cards model 
  * array of cards
  * shuffler algorithm
  * make sure only one copy exist
+
+
+Card: I want 4 piles to put my cards in
+Conversation: The piles should check if I have any duplicate suite and remove the lesser ones
+Confirmation: 
 
 * Create the 4 "piles" logic
  * create remove top card method
