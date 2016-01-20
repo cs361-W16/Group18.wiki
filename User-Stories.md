@@ -17,6 +17,10 @@ Confirmation:
  * create remove top card method
  * check if pile is empty and which of the 3 other pile's top card should be moved to it
 
+Card: As a player I want to play the game 
+Conversation: The deck should deal and the piles should interact with me  
+Confirmation:   
+
 * Create game logic
  * Deal 4 random cards
  * Check top card function
