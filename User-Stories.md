@@ -30,19 +30,19 @@ Confirmation:
 
 -----------------------------------------------------------
 
-Story 1: As a player, I want the ability to shuffle my deck before playing the game.
-	-Cards should come out randomly after the game starts
-	-confirm: it will come out randomly after the game starts
+Story 1: As a player, I want the ability to shuffle my deck before playing the game.  
+	-Cards should come out randomly after the game starts  
+	-confirm: it will come out randomly after the game starts  
 
-story 2: As a player, I want to remove the lower card of the same suit manually.
-	-Card cannot be removed automatically, user needs to see what cards were removed
-	-Logic has to check that two of the same suits are on top, and the lower one is the one removed.
-	-Remove Button should ask which column to remove from.
-	-confirm: correct card is removed.
+story 2: As a player, I want to remove the lower card of the same suit manually.  
+	-Card cannot be removed automatically, user needs to see what cards were removed  
+	-Logic has to check that two of the same suits are on top, and the lower one is the one removed.  
+	-Remove Button should ask which column to remove from.  
+	-confirm: correct card is removed.  
 
-Story 3: As a player, I want to move my card to an empty column if applicable.
-	-Allow user to choose which card to move to the column of their choice.
-	-Move button to pick column to move, and move to column. Should have two boxes to
-	-allow inputs of integers of 1-4
-	-confirm: if it works?
+Story 3: As a player, I want to move my card to an empty column if applicable.  
+	-Allow user to choose which card to move to the column of their choice.  
+	-Move button to pick column to move, and move to column. Should have two boxes to  
+	-allow inputs of integers of 1-4  
+	-confirm: if it works?  
 	
