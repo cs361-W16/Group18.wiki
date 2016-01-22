@@ -44,7 +44,14 @@ Task:
 
 -----------------------------------------------------------
 
+-----------------------------------------------------------
+Card: As a player, I want to see my score during the game  
+Estimation: <1 day   
+Confirm: if the score shows up.  
+  
+Task:
+* Game shows number of remaining cards in deck.   
+* Tracks number of wins and losses in the session current session.  
+* Win/Loss confirmation possibly  
 
-
-
-	
+-----------------------------------------------------------
