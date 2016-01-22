@@ -8,7 +8,7 @@
 "S" mall (so as to fit within an iteration)
 "T" estable (in principle, even if there isn't a test for it yet)
 
-
+## Stories
 Card: As a user I want a complete deck of cards and the ability to shuffle my cards
 Conversation: The game is dependent on a 52 card deck.   
 Confirmation: Tests if all and only one copy of the 52 cards are present in the deck.  
