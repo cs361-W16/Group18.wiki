@@ -1,6 +1,6 @@
 
-Card: As a user I want a complete deck of cards  
-Conversation: The game is dependant on 52 card deck and is needed.   
+Card: As a user I want a complete deck of cards and the ability to shuffle my cards
+Conversation: The game is dependent on a 52 card deck.   
 Confirmation: Tests if all and only one copy of the 52 cards are present in the deck.  
 
 * Create deck of cards model 
@@ -9,7 +9,7 @@ Confirmation: Tests if all and only one copy of the 52 cards are present in the 
  * make sure only one copy exist
 
 
-Card: I want 4 piles to put my cards in  
+Card: As a user, I want the game to follow the rules of the AcesUp game automatically.
 Conversation: The piles should check if I have any duplicate suite and remove the lesser ones  
 Confirmation:   
 
